@@ -1,0 +1,818 @@
+/* Styles des divisions principales de la page */
+
+body {
+    background-color: #77AADD;
+    background-image: url(imgs/FONDGLOBAL.jpg);
+    background-repeat: repeat-x;
+    margin: 0% 0%;
+    padding: 0.6em;
+    font-family: "Trebuchet MS", Verdana, Geneva, Arial, Helvetica, sans-serif;
+    font-size: 0.8em;
+}
+
+#page {
+    background-color: white;
+    width: 65%;
+    margin: auto;
+    border: 0.2em solid black;
+    padding: 0.1em;
+}
+
+#entete {
+    background-color: rgb(72, 198, 236);
+    color: #980101;
+    border: solid 0.1em #980101;
+    height: 154px;
+    padding: 0em;
+    border-collapse: separate;
+}
+
+#pied {
+    clear: both;
+    border: solid 0.2em #980101;
+    margin-left: 18%;
+    margin-top: 1em;
+    padding: 0.4em;
+    padding: 0.2em;
+    border-collapse: separate;
+}
+
+#menuGauche {
+    margin-top: 0.8em;
+    padding: 1em;
+    background-color: white;
+    color: rgb(0, 85, 227);
+    float: left;
+    width: 14%;
+}
+
+/* Styles pour les alertes et messages */
+.alert {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.alert-error ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.alert-error li {
+    margin-bottom: 5px;
+}
+
+/* Styles pour le tableau de bord gestionnaire */
+.dashboard-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #980101;
+    margin-bottom: 10px;
+}
+
+.separator {
+    margin: 10px 0;
+}
+
+.separator hr {
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+/* Styles pour la gestion des visiteurs */
+.actions-principales {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.table-container {
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+.table-visiteurs, .table-frais {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+}
+
+.table-visiteurs th, .table-visiteurs td,
+.table-frais th, .table-frais td {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.table-visiteurs th, .table-frais th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    color: #980101;
+}
+
+.table-visiteurs tr:nth-child(even),
+.table-frais tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.table-visiteurs tr:hover,
+.table-frais tr:hover {
+    background-color: #f0f0f0;
+}
+
+/* Styles pour les statuts */
+.statut {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.statut.actif {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.statut.inactif {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.statut.suspendu {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+/* Styles pour les états des frais */
+.etat {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Styles pour les actions */
+.actions {
+    white-space: nowrap;
+}
+
+.btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 2px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* Styles pour les statistiques */
+.stats-container {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.stats-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background-color: white;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+    min-width: 120px;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2em;
+    font-weight: bold;
+    color: #980101;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.9em;
+    color: #6c757d;
+    margin-top: 5px;
+}
+
+/* Styles pour les détails visiteur */
+.detail-container {
+    margin: 20px 0;
+}
+
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.section h3 {
+    color: #980101;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #980101;
+    padding-bottom: 5px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.info-item {
+    padding: 10px;
+    background-color: white;
+    border-radius: 4px;
+    border-left: 4px solid #980101;
+}
+
+.actions-container {
+    padding: 15px;
+    background-color: white;
+    border-radius: 4px;
+}
+
+.actions-container form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.actions-container select {
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.no-data {
+    text-align: center;
+    padding: 40px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.active {
+    background-color: #007bff !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+/* Styles pour les formulaires */
+.formulaire-container {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #980101;
+}
+
+.form-group input, .form-group select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+.form-group small {
+    font-size: 12px;
+    color: #6c757d;
+    margin-top: 3px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    margin-top: 20px;
+}
+
+.info-section {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #e7f3ff;
+    border-left: 4px solid #007bff;
+    border-radius: 4px;
+}
+
+.info-section h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.info-section ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.info-section li {
+    margin-bottom: 5px;
+}
+
+/* Styles pour l'état des visiteurs */
+.actions-export {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    display: flex;
+    gap: 10px;
+}
+
+.resume-stats {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.resume-stats h3 {
+    color: #980101;
+    margin-bottom: 15px;
+}
+
+.liste-etat {
+    margin: 25px 0;
+}
+
+.liste-etat h3 {
+    color: #980101;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #980101;
+    padding-bottom: 5px;
+}
+
+.table-etat {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    background-color: white;
+}
+
+.table-etat th, .table-etat td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.table-etat th {
+    background-color: #980101;
+    color: white;
+    font-weight: bold;
+}
+
+.table-etat tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.table-etat tr:hover {
+    background-color: #f0f0f0;
+}
+
+.info-rapport {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #980101;
+}
+
+.info-rapport h3 {
+    color: #980101;
+    margin-bottom: 15px;
+}
+
+.info-rapport ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.info-rapport li {
+    margin-bottom: 8px;
+}
+
+/* Styles pour l'impression */
+@media print {
+    .actions-export, #menuGauche, .btn {
+        display: none !important;
+    }
+    
+    .table-etat {
+        font-size: 12px;
+    }
+    
+    .table-etat th, .table-etat td {
+        padding: 5px;
+    }
+}
+
+#contenu {
+    border: none;
+    padding: 1.3em;
+    background-color: white;
+    border-left: groove 0.8em #980101;
+    margin-top: 1.2em;
+    margin-left: 18%;
+    /* permet de fixer une hauteur mini sur les navigateurs modernes */
+    min-height: 27em;
+    /* pour obtenir le m�me effet sur IE, sachant que si le contenu d�passe, il
+"poussera" la hauteur en ne respectant pas la norme. On se joue de ses lacunes
+*/
+    height: 27em;
+}
+
+
+/* pour r�tablir le mauvais effet sur les nav. modernes */
+
+html>body #contenu {
+    height: auto;
+}
+
+
+/* style � appliquer � la balise ul d'identifiant menulist */
+
+ul#menuList {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    width: 98%;
+    font-size: 1em;
+}
+
+
+/* style � appliquer aux �l�ments de la balise ul d'identifiant menulist */
+
+ul#menuList li {
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+}
+
+
+/* apparences des liens dans listes et sous-listes non num�rot�es */
+
+ul#menuList a {
+    color: rgb(0, 85, 227);
+    display: block;
+    text-decoration: none;
+    width: 100%;
+}
+
+ul#menuList a:hover {
+    background: rgb(0, 85, 227);
+    color: white;
+}
+
+#entete #logoGSB {
+    float: left;
+    width: 238px;
+    height: 152px;
+}
+
+#entete h1 {
+    margin: 1em;
+    margin-left: 6em;
+    font-size: x-large;
+    text-align: center;
+}
+
+#contenu pre {
+    width: 95%;
+    overflow: scroll;
+}
+
+#contenu h2 {
+    font-size: large;
+    text-align: left;
+    margin: 0;
+    margin-bottom: 0.5em;
+}
+
+.logoValidW3c {
+    display: inline;
+}
+
+#libValidW3c {
+    display: inline;
+    vertical-align: middle;
+}
+
+
+/* Style des formulaires */
+
+.corpsForm {
+    border: solid 0.1em #000;
+    border-bottom-width: 1px;
+    margin-bottom: 0em;
+    width: 95%;
+}
+
+.piedForm {
+    border-bottom-width: 0.1em;
+    border-left-width: 0.1em;
+    border-right-width: 0.1em;
+    border-top-width: 0em;
+    border-style: solid;
+    border-color: #000;
+    text-align: right;
+    width: 95%;
+    margin-top: 0em;
+}
+
+form {
+    margin-bottom: 1em;
+}
+
+.corpsForm legend {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.corpsForm label {
+    float: left;
+    text-align: right;
+    width: 33%;
+    margin: 0;
+    padding: 0 .5em 0 0;
+    line-height: 1.8;
+}
+
+input,
+button,
+textarea,
+select {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 1em;
+}
+
+button {
+    width: 60px;
+    height: 30px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+input:hover,
+textarea:hover,
+select:hover {
+    background-color: #FAFAE6;
+    cursor: pointer;
+}
+
+
+/*  Le texte des messages d'erreur est de couleur rose sur fond ocre et de 
+taille de caract�res l�g�rement sup�rieure � la normale */
+
+.erreur {
+    background-color: rgb(237, 210, 229);
+    color: rgb(203, 28, 128);
+    font-size: 1.1em;
+    width: 95%;
+}
+
+.centre {
+    text-align: center;
+}
+
+.info {
+    background-color: rgb(178, 207, 81);
+    color: white;
+    font-size: 1.1em;
+    width: 95%
+}
+
+.encadre {
+    border: solid 0.1em #000;
+    width: 95%;
+}
+
+
+/* Style pour les liens de la page principale */
+
+#contenu .corpsTexte {
+    width: 80%;
+    font-size: 1.2em;
+}
+
+
+/* Style pour les liens de la page principale */
+
+#contenu a {
+    font-size: 1.1em;
+    color: gray;
+    text-decoration: none;
+}
+
+#contenu a:hover {
+    text-decoration: underline;
+    background-color: #D9BB7A;
+    font-size: 1em;
+}
+
+
+/* Style pour les parties importantes de la page principale */
+
+#contenu strong {
+    font-weight: bold;
+}
+
+
+/* Styles pour les tableaux de la page principale */
+
+#contenu table {
+    background-color: #FFF;
+    border: 0.1em solid #777777;
+    color: black;
+    margin-right: auto;
+    margin-left: 0.3em;
+    border-collapse: collapse;
+}
+
+
+/* Style pour les lignes d'en-t�te des tableaux */
+
+#contenu th {
+    background-color: #77AADD;
+    height: 21px;
+    text-align: left;
+    vertical-align: top;
+    font-weight: bold;
+    border-bottom: 0.1em solid #777777;
+    font-size: 1.1em;
+}
+
+#contenu td {
+    border: 1px solid #777777;
+}
+
+#contenu h3 {
+    font-size: 1.2em;
+}
+
+table.listeLegere {
+    /*    width:80%;*/
+    margin-bottom: 0.5em;
+}
+
+
+/* Tableaux quadrill�s utilis�s pour l'affichage de listes avec contenu l�ger*/
+
+table.listeLegere th,
+table.listeLegere td {
+    border: dotted rgb(178, 207, 81) 0.1em;
+    padding: 0.5em;
+    vertical-align: top;
+    text-align: left;
+}
+
+table.listeLegere caption {
+    font-size: 1.1em;
+    text-align: left;
+    margin-bottom: 0.3em;
+}
+
+table.listeLegere td {
+    vertical-align: top;
+    font-weight: normal;
+}
+
+table.listeLegere th.eltForfait {
+    color: black;
+}
+
+table.listeLegere th.date,
+table.listeLegere th.montant {
+    width: 15%;
+    color: black;
+}
+
+table.listeLegere th.libelle {
+    width: 70%;
+    color: black;
+}
+
+#contenu h2 {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1D2941;
+    text-decoration: none;
+    border: 1px solid #6988BE;
+    padding-left: 25px;
+    background-color: #E9F1FE;
+    height: 28px;
+}
+
+#contenu img {
+    height: 28px;
+    float: left;
+}
+
+.message {
+    background-color: rgb(99, 184, 255);
+    color: rgb(0, 0, 205);
+    font-size: 1.1em;
+    width: 95%;
+}
